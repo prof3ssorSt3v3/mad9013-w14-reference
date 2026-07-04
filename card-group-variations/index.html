@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Ensures that the text characters are displayed properly -->
+    <meta charset="UTF-8" />
+
+    <!-- Properly sizes content across different browser window sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--
+      The site title displayed in the browser tab.
+      Also used for Search Engine Optimization (SEO),
+      Google results, and accessibility tools/screen readers.
+    -->
+    <title>Card Group Variations | W14 - Review</title>
+
+    <!-- Loads Material Icons Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+    <!-- Loads custom supporting CSS stylesheet(s) -->
+    <link rel="stylesheet" href="../css/main.css" />
+
+    <!-- Loads lesson specific CSS stylesheet -->
+    <link rel="stylesheet" href="../css/card-group-variations.css" />
+
+    <!-- Loads Favicon -->
+    <link rel="shortcut icon" href="../favicon.ico" />
+  </head>
+  <body id="page">
+    <!--
+      Accessibility feature that allows users to
+      quickly skip to key areas on the page.
+    -->
+    <ul class="skip-links">
+      <li>
+        <a class="skip-links__link" href="#nav">Skip to site navigation</a>
+      </li>
+      <li>
+        <a class="skip-links__link" href="#main">Skip to main content</a>
+      </li>
+    </ul>
+
+    <!--
+      Main site header. Features our site logo and navigation.
+    -->
+    <header class="navbar">
+      <div class="container">
+        <strong class="navbar__headline">
+          <a href="../" class="navbar__logo">
+            <span class="navbar__week">Week 14</span>
+            <span class="navbar__title">Review</span>
+          </a>
+        </strong>
+        <button class="navbar__toggle" aria-label="Click to open mobile navigation">
+          <span class="navbar__tog navbar__tog--top"></span>
+          <span class="navbar__tog navbar__tog--middle"></span>
+          <span class="navbar__tog navbar__tog--bottom"></span>
+        </button>
+        <nav id="nav" class="navbar__nav">
+          <ul class="navbar__list">
+            <li>
+              <a href="../flex/" class="navbar__link">Flex</a>
+            </li>
+            <li>
+              <a href="../grid/" class="navbar__link">Grid</a>
+            </li>
+            <li>
+              <a href="../card-group-variations/" class="navbar__link" aria-current="page"> Card Group Variations </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!--
+      The main contains ALL of the content unique to this page.
+      Every page MUST have exactly one `main` that is a direct child of `body`.
+    -->
+    <main id="main">
+      <header class="banner">
+        <div class="container">
+          <div class="container--text">
+            <h1 class="banner__headline">Card Group Variations</h1>
+            <p class="banner__byline">Let's compare different methods for creating a card group layout with Flex, Grid, and Container Queries.</p>
+          </div>
+        </div>
+      </header>
+
+      <!-- 
+        ====================================================
+        ============== TUTORIAL CONTENT START ==============
+        ====================================================
+      -->
+
+      <section class="card-group card-group--flex">
+        <div class="container">
+          <h2 class="card-group__title">Card Group - Flex</h2>
+          <ul class="card-group__list">
+            <li class="card-group__item">
+              <div class="card card--full-hover" href="#">
+                <div class="card__image">
+                  <img src="https://placedog.net/500/500?random" alt="A random dog!" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo blanditiis assumenda, cum molestiae nam error.</p>
+                  <a href="#" class="btn">Learn More</a>
+                </div>
+              </div>
+            </li>
+            <li class="card-group__item">
+              <div class="card card--full-hover" href="#">
+                <div class="card__image">
+                  <img src="https://placedog.net/600/600?random" alt="A random dog!" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo blanditiis assumenda, cum molestiae nam error.</p>
+                  <a href="#" class="btn">Learn More</a>
+                </div>
+              </div>
+            </li>
+            <li class="card-group__item">
+              <div class="card card--full-hover" href="#">
+                <div class="card__image">
+                  <img src="https://placedog.net/650/650?random" alt="A random dog!" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo blanditiis assumenda, cum molestiae nam error.</p>
+                  <a href="#" class="btn">Learn More</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card-group card-group--grid-simple">
+        <div class="container">
+          <h2 class="card-group__title">Card Group - Grid Simple</h2>
+          <ul class="card-group__list">
+            <li class="card-group__item">
+              <div class="card card--full-hover" href="#">
+                <div class="card__image">
+                  <img src="https://placedog.net/500/500?random" alt="A random dog!" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo blanditiis assumenda, cum molestiae nam error.</p>
+                  <a href="#" class="btn">Learn More</a>
+                </div>
+              </div>
+            </li>
+            <li class="card-group__item">
+              <div class="card card--full-hover" href="#">
+                <div class="card__image">
+                  <img src="https://placedog.net/600/600?random" alt="A random dog!" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo blanditiis assumenda, cum molestiae nam error.</p>
+                  <a href="#" class="btn">Learn More</a>
+                </div>
+              </div>
+            </li>
+            <li class="card-group__item">
+              <div class="card card--full-hover" href="#">
+                <div class="card__image">
+                  <img src="https://placedog.net/650/650?random" alt="A random dog!" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo blanditiis assumenda, cum molestiae nam error.</p>
+                  <a href="#" class="btn">Learn More</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card-group card-group--12-col-grid">
+        <div class="container">
+          <h2 class="card-group__title">Card Group - 12 Column Grid</h2>
+          <ul class="card-group__list">
+            <li class="card-group__item">
+              <div class="card card--full-hover" href="#">
+                <div class="card__image">
+                  <img src="https://placedog.net/500/500?random" alt="A random dog!" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo blanditiis assumenda, cum molestiae nam error.</p>
+                  <a href="#" class="btn">Learn More</a>
+                </div>
+              </div>
+            </li>
+            <li class="card-group__item">
+              <div class="card card--full-hover" href="#">
+                <div class="card__image">
+                  <img src="https://placedog.net/600/600?random" alt="A random dog!" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo blanditiis assumenda, cum molestiae nam error.</p>
+                  <a href="#" class="btn">Learn More</a>
+                </div>
+              </div>
+            </li>
+            <li class="card-group__item">
+              <div class="card card--full-hover" href="#">
+                <div class="card__image">
+                  <img src="https://placedog.net/650/650?random" alt="A random dog!" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo blanditiis assumenda, cum molestiae nam error.</p>
+                  <a href="#" class="btn">Learn More</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 
+        ====================================================
+        =============== TUTORIAL CONTENT END ===============
+        ====================================================
+      -->
+    </main>
+
+    <!--
+      Site footer. Contains site logo and legal info.
+      
+      Could also contain other concluding information such
+      as repeating the navigation, contact info, and more.
+    -->
+    <footer class="footer">
+      <div class="container container--grid">
+        <div class="footer__column">
+          <a href="../" class="footer__logo">
+            <span class="footer__week">Week 14</span>
+            <span class="footer__title">Review</span>
+          </a>
+        </div>
+
+        <div class="footer__column footer__column--legal">
+          <small>
+            Created for
+            <a href="https://mad9013.vercel.app/">MAD9013 course</a> and free for any use.
+          </small>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Accessibility feature: return to top button -->
+    <a href="#page" class="to-top" aria-label="Click to return to top of the page">
+      <i class="material-symbols-outlined">arrow_upward</i>
+    </a>
+
+    <!--
+      Adds a layer when the mobile navigation is open that
+      allows users to click to the side and auto close the nav
+    -->
+    <div class="click-to-close"></div>
+
+    <!-- Loads custom JavaScript file -->
+    <script src="../js/main.js"></script>
+  </body>
+</html>
